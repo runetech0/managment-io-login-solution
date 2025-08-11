@@ -6,7 +6,7 @@ from managment_api.recaptcha_solver import ReCaptchaSolver
 
 
 async def main() -> None:
-    two_captcha_api_key = "ea5774b4366564a76e12377b5f5edf31"
+    two_captcha_api_key = ""
     user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)"
 
     username = "uiahdfajik"
