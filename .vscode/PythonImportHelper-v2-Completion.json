@@ -1,0 +1,403 @@
+[
+    {
+        "label": "runpy",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "runpy",
+        "description": "runpy",
+        "detail": "runpy",
+        "documentation": {}
+    },
+    {
+        "label": "annotations",
+        "importPath": "__future__",
+        "description": "__future__",
+        "isExtraImport": true,
+        "detail": "__future__",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "site",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "site",
+        "description": "site",
+        "detail": "site",
+        "documentation": {}
+    },
+    {
+        "label": "sys",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "sys",
+        "description": "sys",
+        "detail": "sys",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "logging",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "logging",
+        "description": "logging",
+        "detail": "logging",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "Any",
+        "importPath": "typing",
+        "description": "typing",
+        "isExtraImport": true,
+        "detail": "typing",
+        "documentation": {}
+    },
+    {
+        "label": "httpx",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "httpx",
+        "description": "httpx",
+        "detail": "httpx",
+        "documentation": {}
+    },
+    {
+        "label": "asyncio",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "asyncio",
+        "description": "asyncio",
+        "detail": "asyncio",
+        "documentation": {}
+    },
+    {
+        "label": "re",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "re",
+        "description": "re",
+        "detail": "re",
+        "documentation": {}
+    },
+    {
+        "label": "time",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "time",
+        "description": "time",
+        "detail": "time",
+        "documentation": {}
+    },
+    {
+        "label": "webdriver",
+        "importPath": "selenium",
+        "description": "selenium",
+        "isExtraImport": true,
+        "detail": "selenium",
+        "documentation": {}
+    },
+    {
+        "label": "Options",
+        "importPath": "selenium.webdriver.chrome.options",
+        "description": "selenium.webdriver.chrome.options",
+        "isExtraImport": true,
+        "detail": "selenium.webdriver.chrome.options",
+        "documentation": {}
+    },
+    {
+        "label": "Service",
+        "importPath": "selenium.webdriver.chrome.service",
+        "description": "selenium.webdriver.chrome.service",
+        "isExtraImport": true,
+        "detail": "selenium.webdriver.chrome.service",
+        "documentation": {}
+    },
+    {
+        "label": "TwoCaptcha",
+        "importPath": "twocaptcha",
+        "description": "twocaptcha",
+        "isExtraImport": true,
+        "detail": "twocaptcha",
+        "documentation": {}
+    },
+    {
+        "label": "TwoCaptcha",
+        "importPath": "twocaptcha",
+        "description": "twocaptcha",
+        "isExtraImport": true,
+        "detail": "twocaptcha",
+        "documentation": {}
+    },
+    {
+        "label": "ManagmentClient",
+        "importPath": "managment_api.client",
+        "description": "managment_api.client",
+        "isExtraImport": true,
+        "detail": "managment_api.client",
+        "documentation": {}
+    },
+    {
+        "label": "CloudflareSolver",
+        "importPath": "managment_api.cloud_solver",
+        "description": "managment_api.cloud_solver",
+        "isExtraImport": true,
+        "detail": "managment_api.cloud_solver",
+        "documentation": {}
+    },
+    {
+        "label": "CloudflareSolver",
+        "importPath": "managment_api.cloud_solver",
+        "description": "managment_api.cloud_solver",
+        "isExtraImport": true,
+        "detail": "managment_api.cloud_solver",
+        "documentation": {}
+    },
+    {
+        "label": "ReCaptchaSolver",
+        "importPath": "managment_api.recaptcha_solver",
+        "description": "managment_api.recaptcha_solver",
+        "isExtraImport": true,
+        "detail": "managment_api.recaptcha_solver",
+        "documentation": {}
+    },
+    {
+        "label": "ReCaptchaSolver",
+        "importPath": "managment_api.recaptcha_solver",
+        "description": "managment_api.recaptcha_solver",
+        "isExtraImport": true,
+        "detail": "managment_api.recaptcha_solver",
+        "documentation": {}
+    },
+    {
+        "label": "bin_dir",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "bin_dir = os.path.dirname(abs_file)\nbase = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"managment-api\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "base",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "base = bin_dir[: -len(\"bin\") - 1]  # strip away the bin part from the __file__, plus the path separator\n# prepend bin to PATH (this file is inside the bin directory)\nos.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"managment-api\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"PATH\"]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"PATH\"] = os.pathsep.join([bin_dir, *os.environ.get(\"PATH\", \"\").split(os.pathsep)])\nos.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"managment-api\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV\"]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV\"] = base  # virtual env is right above bin directory\nos.environ[\"VIRTUAL_ENV_PROMPT\"] = \"managment-api\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "os.environ[\"VIRTUAL_ENV_PROMPT\"]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "os.environ[\"VIRTUAL_ENV_PROMPT\"] = \"managment-api\" or os.path.basename(base)  # noqa: SIM222\n# add the virtual environments libraries to the host python import mechanism\nprev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "prev_length",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "prev_length = len(sys.path)\nfor lib in \"../lib/python3.12/site-packages\".split(os.pathsep):\n    path = os.path.realpath(os.path.join(bin_dir, lib))\n    site.addsitedir(path)\nsys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.path[:]",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "sys.path[:] = sys.path[prev_length:] + sys.path[0:prev_length]\nsys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.real_prefix",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "sys.real_prefix = sys.prefix\nsys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "sys.prefix",
+        "kind": 5,
+        "importPath": ".venv.bin.activate_this",
+        "description": ".venv.bin.activate_this",
+        "peekOfCode": "sys.prefix = base",
+        "detail": ".venv.bin.activate_this",
+        "documentation": {}
+    },
+    {
+        "label": "ManagmentClient",
+        "kind": 6,
+        "importPath": "managment_api.client",
+        "description": "managment_api.client",
+        "peekOfCode": "class ManagmentClient:\n    def __init__(\n        self,\n        logger: logging.Logger | None = None,\n        user_agent: str | None = None,\n    ):\n        self.logger = logger or package_logger\n        self.user_agent = user_agent or DEFAULT_USER_AGENT\n        self.url = \"https://managment.io/signin/\"\n        self._session = httpx.AsyncClient()",
+        "detail": "managment_api.client",
+        "documentation": {}
+    },
+    {
+        "label": "CloudflareSolver",
+        "kind": 6,
+        "importPath": "managment_api.cloud_solver",
+        "description": "managment_api.cloud_solver",
+        "peekOfCode": "class CloudflareSolver:\n    def __init__(\n        self,\n        two_captcha_api_key: str,\n        user_agent: str | None = None,\n        logger: logging.Logger | None = None,\n        headless: bool = True,\n    ) -> None:\n        self.two_captcha_api_key = two_captcha_api_key\n        self.user_agent = user_agent or DEFAULT_USER_AGENT",
+        "detail": "managment_api.cloud_solver",
+        "documentation": {}
+    },
+    {
+        "label": "intercept_script",
+        "kind": 5,
+        "importPath": "managment_api.cloud_solver",
+        "description": "managment_api.cloud_solver",
+        "peekOfCode": "intercept_script = \"\"\" \n    console.clear = () => console.log('Console was cleared')\n    const i = setInterval(()=>{\n    if (window.turnstile)\n     console.log('success!!')\n     {clearInterval(i)\n         window.turnstile.render = (a,b) => {\n          let params = {\n                sitekey: b.sitekey,\n                pageurl: window.location.href,",
+        "detail": "managment_api.cloud_solver",
+        "documentation": {}
+    },
+    {
+        "label": "DEFAULT_USER_AGENT",
+        "kind": 5,
+        "importPath": "managment_api.constants",
+        "description": "managment_api.constants",
+        "peekOfCode": "DEFAULT_USER_AGENT = (\n    \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko)\"\n)",
+        "detail": "managment_api.constants",
+        "documentation": {}
+    },
+    {
+        "label": "BaseException",
+        "kind": 6,
+        "importPath": "managment_api.exceptions",
+        "description": "managment_api.exceptions",
+        "peekOfCode": "class BaseException(Exception):\n    pass\nclass CloudflareParamsNotFound(BaseException):\n    pass\nclass CloudflareSolverException(BaseException):\n    pass\nclass CloudflareSolverTimeoutException(CloudflareSolverException):\n    pass\nclass ReCaptchaSolverException(BaseException):\n    pass",
+        "detail": "managment_api.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "CloudflareParamsNotFound",
+        "kind": 6,
+        "importPath": "managment_api.exceptions",
+        "description": "managment_api.exceptions",
+        "peekOfCode": "class CloudflareParamsNotFound(BaseException):\n    pass\nclass CloudflareSolverException(BaseException):\n    pass\nclass CloudflareSolverTimeoutException(CloudflareSolverException):\n    pass\nclass ReCaptchaSolverException(BaseException):\n    pass\nclass CloudflareCookieExpiredException(BaseException):\n    pass",
+        "detail": "managment_api.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "CloudflareSolverException",
+        "kind": 6,
+        "importPath": "managment_api.exceptions",
+        "description": "managment_api.exceptions",
+        "peekOfCode": "class CloudflareSolverException(BaseException):\n    pass\nclass CloudflareSolverTimeoutException(CloudflareSolverException):\n    pass\nclass ReCaptchaSolverException(BaseException):\n    pass\nclass CloudflareCookieExpiredException(BaseException):\n    pass",
+        "detail": "managment_api.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "CloudflareSolverTimeoutException",
+        "kind": 6,
+        "importPath": "managment_api.exceptions",
+        "description": "managment_api.exceptions",
+        "peekOfCode": "class CloudflareSolverTimeoutException(CloudflareSolverException):\n    pass\nclass ReCaptchaSolverException(BaseException):\n    pass\nclass CloudflareCookieExpiredException(BaseException):\n    pass",
+        "detail": "managment_api.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "ReCaptchaSolverException",
+        "kind": 6,
+        "importPath": "managment_api.exceptions",
+        "description": "managment_api.exceptions",
+        "peekOfCode": "class ReCaptchaSolverException(BaseException):\n    pass\nclass CloudflareCookieExpiredException(BaseException):\n    pass",
+        "detail": "managment_api.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "CloudflareCookieExpiredException",
+        "kind": 6,
+        "importPath": "managment_api.exceptions",
+        "description": "managment_api.exceptions",
+        "peekOfCode": "class CloudflareCookieExpiredException(BaseException):\n    pass",
+        "detail": "managment_api.exceptions",
+        "documentation": {}
+    },
+    {
+        "label": "enable_debug_logs",
+        "kind": 2,
+        "importPath": "managment_api.logger",
+        "description": "managment_api.logger",
+        "peekOfCode": "def enable_debug_logs() -> None:\n    logger = logging.getLogger(package_name)\n    logger.setLevel(logging.DEBUG)  # Set log level\n    # 🔥 Make sure a handler is added (VERY IMPORTANT)\n    ch = logging.StreamHandler()  # Console handler\n    ch.setLevel(logging.DEBUG)  # Match the logger's level\n    formatter = logging.Formatter(\n        \"[%(asctime)s|%(levelname)s|%(filename)s:%(lineno)s] - %(message)s\"\n    )\n    ch.setFormatter(formatter)",
+        "detail": "managment_api.logger",
+        "documentation": {}
+    },
+    {
+        "label": "package_name",
+        "kind": 5,
+        "importPath": "managment_api.logger",
+        "description": "managment_api.logger",
+        "peekOfCode": "package_name = \"managment_api\"\nlogger = logging.getLogger(package_name)\nlogger.addHandler(logging.NullHandler())\nlogger.setLevel(logging.WARNING)  # Default: Show only warnings/errors\ndef enable_debug_logs() -> None:\n    logger = logging.getLogger(package_name)\n    logger.setLevel(logging.DEBUG)  # Set log level\n    # 🔥 Make sure a handler is added (VERY IMPORTANT)\n    ch = logging.StreamHandler()  # Console handler\n    ch.setLevel(logging.DEBUG)  # Match the logger's level",
+        "detail": "managment_api.logger",
+        "documentation": {}
+    },
+    {
+        "label": "logger",
+        "kind": 5,
+        "importPath": "managment_api.logger",
+        "description": "managment_api.logger",
+        "peekOfCode": "logger = logging.getLogger(package_name)\nlogger.addHandler(logging.NullHandler())\nlogger.setLevel(logging.WARNING)  # Default: Show only warnings/errors\ndef enable_debug_logs() -> None:\n    logger = logging.getLogger(package_name)\n    logger.setLevel(logging.DEBUG)  # Set log level\n    # 🔥 Make sure a handler is added (VERY IMPORTANT)\n    ch = logging.StreamHandler()  # Console handler\n    ch.setLevel(logging.DEBUG)  # Match the logger's level\n    formatter = logging.Formatter(",
+        "detail": "managment_api.logger",
+        "documentation": {}
+    },
+    {
+        "label": "ReCaptchaSolver",
+        "kind": 6,
+        "importPath": "managment_api.recaptcha_solver",
+        "description": "managment_api.recaptcha_solver",
+        "peekOfCode": "class ReCaptchaSolver:\n    def __init__(\n        self,\n        api_key: str,\n        user_agent: str | None = None,\n        logger: logging.Logger | None = None,\n        min_score: float = 0.9,\n    ):\n        self.api_key = api_key\n        self.user_agent = user_agent",
+        "detail": "managment_api.recaptcha_solver",
+        "documentation": {}
+    }
+]
